@@ -52,7 +52,8 @@ Additional evaluation metrics can include:
 ```text
 Emotion-Echo/
 │
-├── sentiment_analysis.ipynb
+├── api.py
+├── main.py
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
